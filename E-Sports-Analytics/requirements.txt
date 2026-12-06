@@ -1,0 +1,8 @@
+# Required Python libraries for the project
+pandas
+numpy
+kafka-python
+pyarrow
+
+# Install all dependencies using:
+# pip install -r requirements.txt
